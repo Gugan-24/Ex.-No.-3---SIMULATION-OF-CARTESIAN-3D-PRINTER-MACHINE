@@ -1,4 +1,4 @@
-<img width="1217" height="797" alt="image" src="https://github.com/user-attachments/assets/774ff75b-fc99-4cca-88a7-1d8115653e1b" /># Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
+Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
 ### DATE: 02-12-2026
 
 ## AIM:
